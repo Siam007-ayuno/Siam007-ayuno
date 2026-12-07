@@ -3,7 +3,7 @@
 ### Founder, Obsidian Studio — Premium Websites for Small Businesses
 **Design • Develop • Grow**
 
-I build premium, fast, conversion-focused websites for small businesses worldwide — restaurants, clinics, salons, travel companies, and local brands that need to look established online and turn visitors into enquiries.
+I build premium, fast, conversion-focused websites for businesses worldwide — restaurants, clinics, salons, travel companies, and local brands that need to look established online and turn visitors into enquiries.
 
 🌐 **Agency:** [obsidianhq.studio](https://obsidianhq.studio)  
 ✉️ **Contact:** hello@obsidianhq.studio
@@ -33,7 +33,7 @@ Every project starts with research, not a template: the business, its customers,
 
 ## Stack
 
-`HTML` `CSS` `JavaScript` `TypeScript` `Python` `Git & GitHub` `SEO` `n8n (learning)`
+`HTML` `C , C++, CSS` `java , JavaScript` `TypeScript` `Python` `Git & GitHub` `SEO` `n8n (learning)`
 
 ## Background
 
